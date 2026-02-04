@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top, #2a0055, #070013 70%),
+    linear-gradient(135deg, #1a0033, #001f33);
+  color: #f5f5f7;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.game-container {
+  text-align: center;
+}
+
+/* CANVAS */
+canvas {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 0, 200, 0.05),
+    rgba(0, 200, 255, 0.05)
+  );
+  border-radius: 20px;
+  box-shadow:
+    0 0 25px rgba(184, 76, 255, 0.6),
+    0 0 60px rgba(0, 200, 255, 0.2);
+}
+
+/* TITLE */
+h1 {
+  margin-bottom: 10px;
+  background: linear-gradient(90deg, #ff4ecd, #7cf3ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 25px rgba(255, 78, 205, 0.6);
+}
+
+/* SCORE */
+.score {
+  margin: 10px 0;
+  font-size: 1.1rem;
+  color: #cfd6ff;
+  text-shadow: 0 0 10px rgba(124, 243, 255, 0.4);
+}
+
+/* GAME OVER OVERLAY */
+.game-over {
+  position: fixed;
+  inset: 0;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  background: rgba(5, 0, 15, 0.75);
+  backdrop-filter: blur(8px);
+}
+
+/* POPUP BOX */
+.box {
+  background: linear-gradient(
+    160deg,
+    rgba(255, 78, 205, 0.15),
+    rgba(124, 243, 255, 0.12)
+  );
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow:
+    0 0 40px rgba(255, 78, 205, 0.6),
+    0 0 80px rgba(124, 243, 255, 0.3);
+}
+
+/* BUTTON */
+button {
+  margin-top: 15px;
+  padding: 10px 28px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #ff4ecd, #7cf3ff);
+  color: #0a0014;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow:
+    0 0 15px rgba(255, 78, 205, 0.7),
+    0 0 30px rgba(124, 243, 255, 0.4);
+  transition: 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.07);
+  box-shadow:
+    0 0 25px rgba(255, 78, 205, 0.9),
+    0 0 50px rgba(124, 243, 255, 0.6);
+}

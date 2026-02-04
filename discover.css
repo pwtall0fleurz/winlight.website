@@ -1,0 +1,73 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: white;
+  min-height: 100vh;
+}
+
+.navbar {
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(10px);
+}
+
+.glow {
+  text-shadow: 0 0 12px #9f6bff;
+}
+
+.discover-section {
+  margin-top: 100px;
+}
+
+.discover-title-box {
+  margin-bottom: 40px;
+}
+
+.discover-title-box h2 {
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: #f5f3ff;
+}
+
+.discover-title-box p {
+  opacity: 0.7;
+}
+
+.discover-block {
+  margin-bottom: 50px;
+}
+
+.discover-block h4 {
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+.music-tile {
+  background: rgba(255,255,255,0.08);
+  padding: 20px;
+  border-radius: 18px;
+  transition: 0.35s;
+  cursor: pointer;
+}
+
+.music-tile:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 30px rgba(159,107,255,0.45);
+}
+
+.music-tile .title {
+  margin: 0;
+  font-weight: 600;
+}
+
+.music-tile small {
+  opacity: 0.7;
+}
+
+/* Mood Variants */
+.music-tile.sad:hover {
+  box-shadow: 0 0 30px rgba(120,160,255,0.45);
+}
+
+.music-tile.drive:hover {
+  box-shadow: 0 0 30px rgba(255,120,180,0.45);
+}
